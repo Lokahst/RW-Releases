@@ -1,4 +1,4 @@
-![Runewake](https://github.com/Lokahst/RW-Releases/raw/main/showcase/background.png)
+![Runewake](https://github.com/wejkey/RW-Releases/raw/main/showcase/background.png)
 
 # Runewake
 
@@ -38,7 +38,7 @@ Your character has three main attributes:
 
 As you gain overall levels, you receive attribute points to improve one of these three values.
 
-![Creation](https://github.com/Lokahst/RW-Releases/raw/main/showcase/Creation.gif)
+![Creation](https://github.com/wejkey/RW-Releases/raw/main/showcase/Creation.gif)
 
 ## Skills level through use
 
@@ -57,7 +57,7 @@ Each skill has its own level cap, XP requirements, and rewards. Leveling up unlo
 
 Skills can also reach **Legendary** ranks. Once you reach the required level and unlock the available rewards, you can ascend a skill and start leveling it again with additional progression bonuses.
 
-![Skills](https://github.com/Lokahst/RW-Releases/raw/main/showcase/Skills.gif)
+![Skills](https://github.com/wejkey/RW-Releases/raw/main/showcase/Skills.gif)
 
 ## Combat & enemies
 
@@ -96,7 +96,7 @@ The available families include:
 - **Agility** - improves movement speed
 - **Thorns** - damages enemies that attack you
 
-![Enchantments](https://github.com/Lokahst/RW-Releases/raw/main/showcase/Enchants.gif)
+![Enchantments](https://github.com/wejkey/RW-Releases/raw/main/showcase/Enchants.gif)
 
 ## Alchemy
 
@@ -121,7 +121,7 @@ Potion quality ranges from **Potion** through **Draught** and **Philter** to **E
 
 Experiment with different ingredients. Not every combination will produce something useful.
 
-![Alchemy](https://github.com/Lokahst/RW-Releases/raw/main/showcase/Alchemy.gif)
+![Alchemy](https://github.com/wejkey/RW-Releases/raw/main/showcase/Alchemy.gif)
 
 ## Discover and use Shouts
 
@@ -143,7 +143,7 @@ Shouts can have up to three words. Learning additional words improves their effe
 
 Some powerful enemies known as **Voice Bearers** can carry knowledge of these words. Finding them is another reason to explore and fight stronger enemies.
 
-![Shouts](https://github.com/Lokahst/RW-Releases/raw/main/showcase/ShoutsExample.gif)
+![Shouts](https://github.com/wejkey/RW-Releases/raw/main/showcase/ShoutsExample.gif)
 
 ## Explore, travel, and discover
 
@@ -151,9 +151,7 @@ Discover new biomes, dimensions, villages, and other locations to get rewards an
 
 The **Wayfaring** skill unlocks up to three Fast Travel Points as you level it.
 
-Fast Travel is not an instant escape from combat. You need to be in a safe situation, have enough carrying capacity, and remain still while preparing the journey.
-
-![Fast Travel and Codex](ADD_IMAGE_URL_HERE)
+Fast Travel is not escape from combat. You need to be in a safe situation, have enough carrying capacity, and remain still while preparing the journey.
 
 ## Survival mechanics
 
@@ -227,8 +225,8 @@ Your Fishdex and Codex keeps track of your catches, unique species, highest rari
 
 With Vault and a compatible economy plugin, caught fish can also be sold.
 
-![Fih](https://github.com/Lokahst/RW-Releases/raw/main/showcase/Fih.gif)
-![Fihdex](https://github.com/Lokahst/RW-Releases/raw/main/showcase/Fihdex.gif)
+![Fih](https://github.com/wejkey/RW-Releases/raw/main/showcase/Fih.gif)
+![Fihdex](https://github.com/wejkey/RW-Releases/raw/main/showcase/Fihdex.gif)
 
 ## Parties
 
@@ -238,7 +236,7 @@ Create a party of 4, invite friends, and progress together. Parties have their o
 
 Party quests reward both individual players and the party itself.
 
-![Party](https://github.com/Lokahst/RW-Releases/raw/main/showcase/Party.gif)
+![Party](https://github.com/wejkey/RW-Releases/raw/main/showcase/Party.gif)
 
 ---
 
@@ -272,4 +270,6 @@ Most major systems can also be individually enabled or disabled.
 
 ---
 
-Description updated on **November 29, 2026** with version **0.0.1-EarlyAccess.1**. Developed by Wejkey under Lokahst Project.
+Description updated on **December 1, 2026** with version **0.0.1-EarlyAccess.2**.
+
+Developed by Wejkey. This is upgraded plugin with roots of Legends of the North.
